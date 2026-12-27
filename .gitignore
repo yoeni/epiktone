@@ -1,0 +1,11 @@
+node_modules
+dist
+engine/build
+__pycache__/
+*.pyc
+*.pyo
+engine/build-pkg/
+engine/build-lvl/
+release/
+extractor/dist-exe/
+engine/build-tone/

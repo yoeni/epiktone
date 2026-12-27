@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Question or idea
+    url: https://github.com/yoeni/epiktone/discussions
+    about: Ask for help, suggest something or tell us about a tone.
+  - name: Troubleshooting
+    url: https://epiktone.epikturus.space/docs/troubleshooting/
+    about: No sound, crackles, howling, a missing plugin or an empty window.
+  - name: Security problem
+    url: https://github.com/yoeni/epiktone/security/advisories/new
+    about: Report it privately, not in a public issue.

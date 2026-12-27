@@ -1,0 +1,53 @@
+name: Bug report
+description: Something crashes, sounds wrong or does not work.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: Most sound problems have a quick fix in [troubleshooting](https://epiktone.epikturus.space/docs/troubleshooting/).
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What you did, what you expected and what happened instead.
+    validations:
+      required: true
+  - type: dropdown
+    id: product
+    attributes:
+      label: Where?
+      options:
+        - Standalone app
+        - VST3 plugin
+        - Installer or uninstaller
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Epiktone version
+      description: Click the name at the top of the window.
+      placeholder: 0.1.0
+    validations:
+      required: true
+  - type: input
+    id: windows
+    attributes:
+      label: Windows version
+      placeholder: Windows 11 24H2
+  - type: input
+    id: audio
+    attributes:
+      label: Audio interface and settings
+      description: Interface, driver type, sample rate and buffer size.
+      placeholder: Interface name, ASIO, 48000 Hz, 128
+  - type: input
+    id: daw
+    attributes:
+      label: DAW and version
+      description: Only for the plugin.
+  - type: textarea
+    id: extra
+    attributes:
+      label: Anything else
+      description: A screenshot, or the preset as a zipped .epiktone file. Don't attach recordings you don't have the right to share.

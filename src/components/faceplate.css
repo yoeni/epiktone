@@ -1,0 +1,42 @@
+/* Faceplate displays and badges. */
+#fp-scope-canvas { width: 200px; height: 31px; display: block; }
+#fp-gr-db { color: #38bdf8; }
+.hw-gr-box.fp-gate { min-width: 106px; }
+#fp-gate-badge { font-family: var(--font-mono); font-size: 11px; font-weight: 800; color: #10b981; }
+#fp-gate-badge.gating { color: #f59e0b; }
+.fp-tap-copy { text-align: left; font-family: var(--font-mono); }
+.fp-tap-title { font-size: 10px; font-weight: 800; letter-spacing: 0.1em; color: #e0f2fe; }
+.fp-tap-rate { font-size: 9px; color: var(--ink-mid); }
+#fp-flags { display: inline-flex; gap: 6px; }
+#fp-stage-index { font-family: var(--font-mono); font-size: 9.5px; color: var(--ink-low); }
+.fp-reset-group { display: flex; align-items: center; gap: 10px; }
+.fp-reset-label { position: relative; z-index: 2; }
+.faceplate .knob-value-box { touch-action: none; }
+
+.cab-stage-layout .cab-a { color: #f59e0b; }
+.cab-stage-layout .cab-b { color: #38bdf8; }
+.cab-coord-card > :first-child { font-weight: 700; margin-bottom: 2px; }
+.cab-coord-card > :last-child { color: var(--ink-hi); }
+.cab-controls-deck .macro-head > :is(.cab-a, .cab-b) { font-family: var(--font-mono); font-size: 9.5px; }
+.cab-blend-label { font-size: 10px; font-weight: 700; color: var(--ink-mid); }
+#cab-blend-fader .fader-fill { background: #d97706; }
+.cab-switches { display: flex; gap: 6px; justify-content: space-between; }
+.cab-switches .toggle-pill { flex: 1; justify-content: center; }
+.cab-switches .lock-pill { height: 27px; padding: 0 10px; }
+.cab-controls-deck .knobs-matrix { padding-top: 2px; }
+
+/* Room Air exposes the existing IR mix and room controls without replacing
+   the three front-panel dials or treating a dry/wet mix as a level in dB. */
+.speaker-xray-bay .cab-room-controls {
+  position: absolute;
+  z-index: 9;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 232px;
+  padding: 12px;
+  background: #151518;
+  border: 1px solid var(--line-subtle);
+  border-radius: 7px;
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.88);
+}
